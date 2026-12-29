@@ -1,0 +1,22 @@
+{
+  "width": 540,
+  "height": 960,
+  "fps": 24,
+  "scenes": [
+    {
+      "duration": 2.5,
+      "eyebrow": "01 / THE WORKFLOW",
+      "title": "MAKE IDEAS\nMOVE.",
+      "subtitle": "Open-source motion graphics for AI agents",
+      "prompt": "Plan. Design. Render."
+    },
+    {
+      "duration": 3.5,
+      "eyebrow": "02 / LIVE PROMPT",
+      "title": "FROM TEXT\nTO MOTION",
+      "subtitle": "One brief. A repeatable production system.",
+      "prompt": "Create a 9:16 cinematic explainer."
+    }
+  ],
+  "accent": "#fc6759"
+}

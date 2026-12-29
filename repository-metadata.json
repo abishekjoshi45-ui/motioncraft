@@ -1,0 +1,22 @@
+{
+  "name": "motioncraft",
+  "description": "Open-source Agent Skills for motion graphics, video editing workflows, animated subtitles, kinetic typography and voiceover silence trimming with FFmpeg and Python.",
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "video-editing",
+    "motion-graphics",
+    "kinetic-typography",
+    "animated-captions",
+    "subtitles",
+    "audio-processing",
+    "ffmpeg",
+    "python",
+    "short-form-video",
+    "open-source"
+  ],
+  "homepage": "https://abishekjoshi45-ui.github.io/motioncraft/",
+  "visibility": "public (review before publishing)",
+  "default_branch": "main"
+}
